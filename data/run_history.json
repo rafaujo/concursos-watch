@@ -1994,5 +1994,19 @@
     "official_read": 0,
     "official_reclassified": 0,
     "official_failures": 347
+  },
+  {
+    "run_at": "2026-11-29T16:21:33-03:00",
+    "discovered": 362,
+    "known": 362,
+    "new": 0,
+    "changed_listings": 1,
+    "processed": 184,
+    "failures": 0,
+    "relevant_new": 0,
+    "official_processed": 344,
+    "official_read": 1,
+    "official_reclassified": 0,
+    "official_failures": 343
   }
 ]
