@@ -2008,5 +2008,19 @@
     "official_read": 1,
     "official_reclassified": 0,
     "official_failures": 343
+  },
+  {
+    "run_at": "2026-11-30T21:07:21-03:00",
+    "discovered": 367,
+    "known": 344,
+    "new": 23,
+    "changed_listings": 20,
+    "processed": 223,
+    "failures": 0,
+    "relevant_new": 10,
+    "official_processed": 348,
+    "official_read": 0,
+    "official_reclassified": 0,
+    "official_failures": 348
   }
 ]
