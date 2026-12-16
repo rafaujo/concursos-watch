@@ -156966,5 +156966,1504 @@
         "access": "HUMAN_VERIFICATION_REQUIRED"
       }
     ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ufgd-ms-abre-selecao-para-professores-visitantes-com-salarios-que-superam-13-mil": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ufgd-ms-abre-selecao-para-professores-visitantes-com-salarios-que-superam-13-mil",
+        "type": "PCI_HTML",
+        "content_hash": "317968f1522d985dad403790fbeeb105eb140cd8b9f2dfc78365428b1503b228",
+        "page_count": 1,
+        "extracted_chars": 7840,
+        "truncated": false,
+        "title": "UFGD - MS abre seleção para professores visitantes com salários que superam R$ 13 mil",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-15",
+        "registration_end": "2027-01-15"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 14",
+        "url": null,
+        "pci_link_id": "1709484",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/iftm-mg-abre-processo-seletivo-para-professores-substitutos-no-campus-uberaba": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/iftm-mg-abre-processo-seletivo-para-professores-substitutos-no-campus-uberaba",
+        "type": "PCI_HTML",
+        "content_hash": "78d9ce66772169801606bc0cfae205088b0990a75ab814f5183ac95198832ad1",
+        "page_count": 1,
+        "extracted_chars": 16161,
+        "truncated": false,
+        "title": "IFTM - MG abre processo seletivo para professores substitutos no campus Uberaba",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-08",
+        "registration_end": "2026-12-17"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 2 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 40/2026",
+        "url": null,
+        "pci_link_id": "1709492",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      },
+      {
+        "label": "ANEXOS DO EDITAL Nº 40/2026 (FORMULÁRIOS, CRONOGRAMA E MINUTA)",
+        "url": null,
+        "pci_link_id": "1709493",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-jesuitas-pr-abre-concurso-publico-com-34-vagas-e-salarios-de-ate-15574": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jesuitas-pr-abre-concurso-publico-com-34-vagas-e-salarios-de-ate-15574",
+        "type": "PCI_HTML",
+        "content_hash": "3c0defbb948d43d7af0914551defe3c0c9b14349ff56c9f537d3cc4cbec7fab0",
+        "page_count": 1,
+        "extracted_chars": 8560,
+        "truncated": false,
+        "title": "Prefeitura de Jesuítas - PR abre concurso público com 34 vagas e salários de até R$ 15.574,22",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-21",
+        "registration_end": "2027-02-03"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE CONCURSO PÚBLICO Nº 001/2026",
+        "url": null,
+        "pci_link_id": "1709442",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-processo-seletivo-para-professor-substituto-de-administracao-em-frederico-westphalen": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-processo-seletivo-para-professor-substituto-de-administracao-em-frederico-westphalen",
+        "type": "PCI_HTML",
+        "content_hash": "06e4744acbb9289c9544a1d1859c76c97e5e408c34886da526597f68df90c268",
+        "page_count": 1,
+        "extracted_chars": 10795,
+        "truncated": false,
+        "title": "IFFar - RS abre processo seletivo para professor substituto de administração em Frederico Westphalen",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-21",
+        "registration_end": "2026-12-28"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 182/2026",
+        "url": null,
+        "pci_link_id": "1709473",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-selecao-para-professor-substituto-de-engenharia-eletrica": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-selecao-para-professor-substituto-de-engenharia-eletrica",
+        "type": "PCI_HTML",
+        "content_hash": "64406563ae4d4e6b3d8b1aa32b122adc25474e7b68232138514337a277a22f6e",
+        "page_count": 1,
+        "extracted_chars": 15781,
+        "truncated": false,
+        "title": "UFOP - MG abre seleção para professor substituto de Engenharia Elétrica",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-18",
+        "registration_end": "2026-12-27"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 42",
+        "url": null,
+        "pci_link_id": "1709480",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373",
+        "type": "PCI_HTML",
+        "content_hash": "a0267bed8121dac4cca6f7ab53626895386e57491efc9f7e00ff524eac6b917f",
+        "page_count": 1,
+        "extracted_chars": 15166,
+        "truncated": false,
+        "title": "Prefeitura de Capela do Alto - SP abre processo seletivo para cadastro reserva com salários de até R$ 5.373,98",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-30"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE PROCESSO SELETIVO Nº 001/2026",
+        "url": null,
+        "pci_link_id": "1709504",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-cadastro-reserva-de-professores-temporarios": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-cadastro-reserva-de-professores-temporarios",
+        "type": "PCI_HTML",
+        "content_hash": "0d2bbb96f3c31a1445dbe81b773d0a6f5884c83f49b534d2cc15c87a942519a8",
+        "page_count": 1,
+        "extracted_chars": 15581,
+        "truncated": false,
+        "title": "Prefeitura de Severínia - SP abre processo seletivo para cadastro reserva de professores temporários",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-30"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026",
+        "url": null,
+        "pci_link_id": "1709448",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais",
+        "type": "PCI_HTML",
+        "content_hash": "a7b36c3d8df58b052a5f456b28b20f90030d2d9ab41c5f6e8e653cff82d46062",
+        "page_count": 1,
+        "extracted_chars": 16722,
+        "truncated": false,
+        "title": "Prefeitura de Dracena - SP abre seleção para cadastro reserva de professores eventuais",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2027-01-05"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 003",
+        "url": null,
+        "pci_link_id": "1709453",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-branca-mt-abre-concurso-com-41-vagas-e-cadastro-reserva": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-branca-mt-abre-concurso-com-41-vagas-e-cadastro-reserva",
+        "type": "PCI_HTML",
+        "content_hash": "9c90b5ffca3a578d5942b21d06a9f7e0898b6dac5e80931e70df18d7166428fb",
+        "page_count": 1,
+        "extracted_chars": 8197,
+        "truncated": false,
+        "title": "Prefeitura de Ponte Branca - MT abre concurso com 41 vagas e cadastro reserva",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-22",
+        "registration_end": "2027-01-20"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE CONCURSO PÚBLICO Nº 001/2026",
+        "url": null,
+        "pci_link_id": "1709467",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-docente-na-area-de-saude-coletiva-em-niteroi": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-docente-na-area-de-saude-coletiva-em-niteroi",
+        "type": "PCI_HTML",
+        "content_hash": "1595879f96a496899eb80ba14a45a6c90e2918ab2cdc6c04335a0ddedbf16be2",
+        "page_count": 1,
+        "extracted_chars": 6320,
+        "truncated": false,
+        "title": "UFF - RJ abre processo seletivo para docente na área de Saúde Coletiva em Niterói",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-28",
+        "registration_end": "2027-01-13"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 167/2026",
+        "url": null,
+        "pci_link_id": "1709488",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-leverger-mt-abre-92-vagas-e-cadastro-reserva": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-leverger-mt-abre-92-vagas-e-cadastro-reserva",
+        "type": "PCI_HTML",
+        "content_hash": "c386e5aa93439030fa2dea640bdc9009221aa5c8c5fb01057c150f2d0b4c1bc3",
+        "page_count": 1,
+        "extracted_chars": 9725,
+        "truncated": false,
+        "title": "Prefeitura de Santo Antônio do Leverger - MT abre 92 vagas e cadastro reserva",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-29"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 01/2026",
+        "url": null,
+        "pci_link_id": "1709443",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-paraiso-mg-abre-processo-seletivo-com-244-vagas-na-educacao": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-paraiso-mg-abre-processo-seletivo-com-244-vagas-na-educacao",
+        "type": "PCI_HTML",
+        "content_hash": "2696f8471f4299a48e6712c43e36b88d3c63cc88f132302a06472e4089226d3e",
+        "page_count": 1,
+        "extracted_chars": 16556,
+        "truncated": false,
+        "title": "Prefeitura de Santana do Paraíso - MG abre processo seletivo com 244 vagas na educação",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-14",
+        "registration_end": "2026-12-28"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 001/2027",
+        "url": null,
+        "pci_link_id": "1709446",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao",
+        "type": "PCI_HTML",
+        "content_hash": "ac62e147e900e05b291c3736490eb98840fac3765394d7a5f841550f38acbf5e",
+        "page_count": 1,
+        "extracted_chars": 16996,
+        "truncated": false,
+        "title": "Prefeitura de Dracena - SP abre seleção para cadastro de reserva na educação",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-26",
+        "registration_end": "2026-12-29"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 002",
+        "url": null,
+        "pci_link_id": "1709452",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreira-sales-pr-abre-processo-seletivo-com-vagas-para-professores": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreira-sales-pr-abre-processo-seletivo-com-vagas-para-professores",
+        "type": "PCI_HTML",
+        "content_hash": "0384ac6b5fc7917bdc9fa366613d9f9a0c02309f2958e18ca6f2abb75cfb19d5",
+        "page_count": 1,
+        "extracted_chars": 7913,
+        "truncated": false,
+        "title": "Prefeitura de Moreira Sales - PR abre processo seletivo com vagas para professores",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-15",
+        "registration_end": "2026-12-18"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 005/2026",
+        "url": null,
+        "pci_link_id": "1709441",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-cadastro-reserva-e-contratacoes-temporarias": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-cadastro-reserva-e-contratacoes-temporarias",
+        "type": "PCI_HTML",
+        "content_hash": "bd0b0952316bda67bb2122c1950d67e478878bc955335aee3155f17c15d54eec",
+        "page_count": 1,
+        "extracted_chars": 10474,
+        "truncated": false,
+        "title": "Prefeitura de Santa Vitória do Palmar - RS abre seleção para cadastro reserva e contratações temporárias",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": null,
+        "registration_end": "2026-12-17"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 2 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 01/2026",
+        "url": null,
+        "pci_link_id": "1709481",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      },
+      {
+        "label": "EDITAL Nº 01/2026",
+        "url": null,
+        "pci_link_id": "1709482",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-veranopolis-rs-abre-processo-seletivo-para-area-da-educacao": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-veranopolis-rs-abre-processo-seletivo-para-area-da-educacao",
+        "type": "PCI_HTML",
+        "content_hash": "a6d6354cb237917ab77aefbd132d4525e5cfd9875f43320260ea2ceee8e81c89",
+        "page_count": 1,
+        "extracted_chars": 9324,
+        "truncated": false,
+        "title": "Prefeitura de Veranópolis - RS abre processo seletivo para área da educação",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-17"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 251",
+        "url": null,
+        "pci_link_id": "1709458",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-selecao-para-professores-substitutos-no-campus-alegrete": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-selecao-para-professores-substitutos-no-campus-alegrete",
+        "type": "PCI_HTML",
+        "content_hash": "e8dd323708f91fcfe589c63fb345908441101a1d357fc2ebe18404e1a4fbebbf",
+        "page_count": 1,
+        "extracted_chars": 9919,
+        "truncated": false,
+        "title": "IFFar - RS abre seleção para professores substitutos no campus Alegrete",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-22",
+        "registration_end": "2027-01-03"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 243",
+        "url": null,
+        "pci_link_id": "1709444",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/unc-sc-abre-processos-seletivos-para-professores-com-3-vagas-em-mafra-e-canoinhas": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/unc-sc-abre-processos-seletivos-para-professores-com-3-vagas-em-mafra-e-canoinhas",
+        "type": "PCI_HTML",
+        "content_hash": "252e82ab7f97a5bf0b95a3463f6934891bc320444dc77ec8931594e7bf267cf8",
+        "page_count": 1,
+        "extracted_chars": 13350,
+        "truncated": false,
+        "title": "UNC - SC abre processos seletivos para professores com 3 vagas em Mafra e Canoinhas",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-15",
+        "registration_end": "2027-02-02"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 2 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 2721/2026",
+        "url": null,
+        "pci_link_id": "1709496",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      },
+      {
+        "label": "EDITAL Nº 2710/2026",
+        "url": null,
+        "pci_link_id": "1709497",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ifpi-pi-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8058": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ifpi-pi-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8058",
+        "type": "PCI_HTML",
+        "content_hash": "e3e749dacf1ec3cb0130b9de600396981b900c6b32c851f46a7f2c7c34c6d06f",
+        "page_count": 1,
+        "extracted_chars": 6224,
+        "truncated": false,
+        "title": "IFPI - PI abre processo seletivo para professor substituto com salários de até R$ 8.058,29",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-09",
+        "registration_end": "2026-12-17"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 2 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 35/2026",
+        "url": null,
+        "pci_link_id": "1709456",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      },
+      {
+        "label": "ANEXO I - RELAÇÃO DE TEMAS PARA A PROVA DE DESEMPENHO DIDÁTICO",
+        "url": null,
+        "pci_link_id": "1709457",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-governador-eugenio-barros-ma-abre-selecao-para-diversas-areas-com-salarios-de-ate-2120": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-governador-eugenio-barros-ma-abre-selecao-para-diversas-areas-com-salarios-de-ate-2120",
+        "type": "PCI_HTML",
+        "content_hash": "b408a9e2435e12e322cca7b47be4a56ce6cbd5440af2a08dcbee074555e77c4e",
+        "page_count": 1,
+        "extracted_chars": 10113,
+        "truncated": false,
+        "title": "Prefeitura de Governador Eugênio Barros - MA abre seleção para diversas áreas com salários de até R$ 2.120,00",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": null,
+        "registration_end": "2026-12-18"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026",
+        "url": null,
+        "pci_link_id": "1709445",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-gotardo-mg-abre-processo-seletivo-para-area-da-educacao-com-diversas-vagas-e-cadastro-reserva": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-gotardo-mg-abre-processo-seletivo-para-area-da-educacao-com-diversas-vagas-e-cadastro-reserva",
+        "type": "PCI_HTML",
+        "content_hash": "c939cb89e6f57420ed4b58020494c48594a30383e562470ebfc23773b2ba57c4",
+        "page_count": 1,
+        "extracted_chars": 16130,
+        "truncated": false,
+        "title": "Prefeitura de São Gotardo - MG abre processo seletivo para área da educação com diversas vagas e cadastro reserva",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-21"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 01/2026",
+        "url": null,
+        "pci_link_id": "1709447",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/semed-dourados-ms-abre-processo-seletivo-para-professores-de-apoio-pedagogico": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/semed-dourados-ms-abre-processo-seletivo-para-professores-de-apoio-pedagogico",
+        "type": "PCI_HTML",
+        "content_hash": "fef9d9bb3306abfe31bc1d26332202359c4ca88e8b0b23bb6cac3918f8a324ff",
+        "page_count": 1,
+        "extracted_chars": 6023,
+        "truncated": false,
+        "title": "SEMED Dourados - MS abre processo seletivo para professores de apoio pedagógico",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-17",
+        "registration_end": "2026-12-21"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 168/2026",
+        "url": null,
+        "pci_link_id": "1709499",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-dourados-ms-abre-selecoes-para-professores-na-rede-municipal": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dourados-ms-abre-selecoes-para-professores-na-rede-municipal",
+        "type": "PCI_HTML",
+        "content_hash": "8c8f4b5fcc68cbdafa45ed1dfd7074a447f12cf92be314cd0a4dcb55bb6f903f",
+        "page_count": 1,
+        "extracted_chars": 6680,
+        "truncated": false,
+        "title": "Prefeitura de Dourados - MS abre seleções para professores na rede municipal",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-17",
+        "registration_end": "2026-12-23"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 2 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 169/2026",
+        "url": null,
+        "pci_link_id": "1709519",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      },
+      {
+        "label": "EDITAL Nº 175/2026",
+        "url": null,
+        "pci_link_id": "1709520",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-matematica-com-ganhos-de-ate-8058": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-matematica-com-ganhos-de-ate-8058",
+        "type": "PCI_HTML",
+        "content_hash": "d2bd8f569ef069618e1078fb19432b77ae0f04330c147847f2ec4ee49c3e36f8",
+        "page_count": 1,
+        "extracted_chars": 5616,
+        "truncated": false,
+        "title": "UFPI - PI abre processo seletivo para professor substituto de Matemática com ganhos de até R$ 8.058,29",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-29"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 13/2026",
+        "url": null,
+        "pci_link_id": "1709471",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-vaga-para-professor-substituto-de-fisica-em-bom-jesus": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-vaga-para-professor-substituto-de-fisica-em-bom-jesus",
+        "type": "PCI_HTML",
+        "content_hash": "6f5fd726bc4760e1220703f41537eaada81478ae37320b7a0126e6206d97b8d2",
+        "page_count": 1,
+        "extracted_chars": 5327,
+        "truncated": false,
+        "title": "UFPI - PI abre vaga para professor substituto de Física em Bom Jesus",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-29"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 14",
+        "url": null,
+        "pci_link_id": "1709478",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-vaga-para-professor-substituto-em-bom-jesus": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-vaga-para-professor-substituto-em-bom-jesus",
+        "type": "PCI_HTML",
+        "content_hash": "52e5400a38e00bf5b81234baed970ec3572b2cba7a2f71d11a23509259237037",
+        "page_count": 1,
+        "extracted_chars": 5587,
+        "truncated": false,
+        "title": "UFPI - PI abre vaga para professor substituto em Bom Jesus",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-29"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 15/2026",
+        "url": null,
+        "pci_link_id": "1709479",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-professores-temporarios-em-diversas-areas": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-professores-temporarios-em-diversas-areas",
+        "type": "PCI_HTML",
+        "content_hash": "502092684c607c9cae85ed3fc865eef582951d51492e5e5920be4aca640556fb",
+        "page_count": 1,
+        "extracted_chars": 15833,
+        "truncated": false,
+        "title": "Prefeitura de Severínia - SP abre processo seletivo para professores temporários em diversas áreas",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2026-12-30"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026",
+        "url": null,
+        "pci_link_id": "1709459",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ifpi-pi-abre-vaga-para-professor-substituto-em-pio-ix": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ifpi-pi-abre-vaga-para-professor-substituto-em-pio-ix",
+        "type": "PCI_HTML",
+        "content_hash": "5579d29eb84fc0887f38bc17a698d8831cc225c73a2b97894801d69ed81e7e84",
+        "page_count": 1,
+        "extracted_chars": 5422,
+        "truncated": false,
+        "title": "IFPI - PI abre vaga para professor substituto em Pio IX",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-17",
+        "registration_end": "2027-01-04"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 92/2026",
+        "url": null,
+        "pci_link_id": "1709490",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-terenos-ms-abre-processo-seletivo-para-educacao-com-5-vagas-e-cadastro-reserva": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terenos-ms-abre-processo-seletivo-para-educacao-com-5-vagas-e-cadastro-reserva",
+        "type": "PCI_HTML",
+        "content_hash": "4eb9b41cd56dbae25054d8b4179ebde26b0b0aa83b39986a34c0f297bbc6b548",
+        "page_count": 1,
+        "extracted_chars": 6901,
+        "truncated": false,
+        "title": "Prefeitura de Terenos - MS abre processo seletivo para educação com 5 vagas e cadastro reserva",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2027-01-04",
+        "registration_end": "2027-01-06"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026",
+        "url": null,
+        "pci_link_id": "1709521",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-veredinha-mg-abre-selecao-para-professores-com-salarios-de-3078": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-veredinha-mg-abre-selecao-para-professores-com-salarios-de-3078",
+        "type": "PCI_HTML",
+        "content_hash": "b6593b73c47c3614036bd471ab11d69717a426f2461d25a98880b2f084ed9979",
+        "page_count": 1,
+        "extracted_chars": 15828,
+        "truncated": false,
+        "title": "Prefeitura de Veredinha - MG abre seleção para professores com salários de R$ 3.078,38",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2027-01-04",
+        "registration_end": "2027-01-10"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 02",
+        "url": null,
+        "pci_link_id": "1709461",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-campinapolis-mt-abre-selecao-com-salarios-de-ate-20-mil": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campinapolis-mt-abre-selecao-com-salarios-de-ate-20-mil",
+        "type": "PCI_HTML",
+        "content_hash": "f79a9b9aec24656865b91361b45c5491c01656d4c3c48c3fd633471aeb41ba67",
+        "page_count": 1,
+        "extracted_chars": 12173,
+        "truncated": false,
+        "title": "Prefeitura de Campinápolis - MT abre seleção com salários de até R$ 20 mil",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2027-01-04",
+        "registration_end": "2027-01-12"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 001/2026 (DIÁRIO AMM-MT Nº 5137, PÁGINAS 481 A 503)",
+        "url": null,
+        "pci_link_id": "1709495",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/uff-rj-abre-vaga-para-professor-substituto-com-salario-de-3998-em-rio-das-ostras": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/uff-rj-abre-vaga-para-professor-substituto-com-salario-de-3998-em-rio-das-ostras",
+        "type": "PCI_HTML",
+        "content_hash": "db612ed4424ecee683eaf7cb407f4586ca86bf0aabd71a715a8386417bdb7c69",
+        "page_count": 1,
+        "extracted_chars": 6298,
+        "truncated": false,
+        "title": "UFF - RJ abre vaga para professor substituto com salário de R$ 3.998,24 em Rio das Ostras",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-21",
+        "registration_end": "2027-01-14"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 164/2026",
+        "url": null,
+        "pci_link_id": "1709485",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/uff-rj-abre-selecao-para-professor-de-direito-com-salario-de-6157": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/uff-rj-abre-selecao-para-professor-de-direito-com-salario-de-6157",
+        "type": "PCI_HTML",
+        "content_hash": "12f10f6511d441419e9ad3d0e542afd87a5cdbf10db0bd71bc47c63d2b1006c5",
+        "page_count": 1,
+        "extracted_chars": 6131,
+        "truncated": false,
+        "title": "UFF - RJ abre seleção para professor de Direito com salário de R$ 6.157,29",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2027-01-04",
+        "registration_end": "2027-01-14"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 165/2026",
+        "url": null,
+        "pci_link_id": "1709486",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-de-economia-brasileira": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-de-economia-brasileira",
+        "type": "PCI_HTML",
+        "content_hash": "bef24e775b491cf548cf975574fca77d6e3a904fa5fcd81c187c0a32f33fae7f",
+        "page_count": 1,
+        "extracted_chars": 6409,
+        "truncated": false,
+        "title": "UFF - RJ abre processo seletivo para professor substituto de Economia Brasileira",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2027-01-04",
+        "registration_end": "2027-01-14"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 166/2026",
+        "url": null,
+        "pci_link_id": "1709487",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-recreio-mg-abre-processo-seletivo-com-salarios-de-ate-4006": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-recreio-mg-abre-processo-seletivo-com-salarios-de-ate-4006",
+        "type": "PCI_HTML",
+        "content_hash": "35214bc423fb915ac130a1710af0918807ec57ec5c59e1019417407de1e8c165",
+        "page_count": 1,
+        "extracted_chars": 16369,
+        "truncated": false,
+        "title": "Prefeitura de Recreio - MG abre processo seletivo com salários de até R$ 4.006,38",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2027-01-11",
+        "registration_end": "2027-01-15"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026",
+        "url": null,
+        "pci_link_id": "1709455",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/prefeitura-de-lagoa-santa-mg-suspende-concurso-publico-do-edital-n-001-2026": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lagoa-santa-mg-suspende-concurso-publico-do-edital-n-001-2026",
+        "type": "PCI_HTML",
+        "content_hash": "9d13a0b3b32742d6f09e3739823a8c647830047a9004c3a22f866dbc3b61c092",
+        "page_count": 1,
+        "extracted_chars": 17821,
+        "truncated": false,
+        "title": "Prefeitura de Lagoa Santa - MG suspende concurso público do Edital nº 001/2026",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2026-12-16",
+        "registration_end": "2027-01-18"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 2 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 01/2026",
+        "url": null,
+        "pci_link_id": "1705734",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      },
+      {
+        "label": "DECRETO Nº 6.263/2026 SUSPENSÃO DO CONCURSO",
+        "url": null,
+        "pci_link_id": "1709491",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-processo-seletivo-para-professor-substituto-com-salario-de-8058": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-processo-seletivo-para-professor-substituto-com-salario-de-8058",
+        "type": "PCI_HTML",
+        "content_hash": "55012cc551e3c2dec3db8ff00d1cd285516f0d4996fae7d2de949d461c70d3bc",
+        "page_count": 1,
+        "extracted_chars": 6276,
+        "truncated": false,
+        "title": "UFMT - MT abre processo seletivo para professor substituto com salário de R$ 8.058,29",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": null,
+        "registration_end": "2027-02-02"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 1",
+        "url": null,
+        "pci_link_id": "1709489",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-assistente-em-assis": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-assistente-em-assis",
+        "type": "PCI_HTML",
+        "content_hash": "e33af276d787c3a8635079ca5b11823284db07ce721c5bb6273bdd6475876ff4",
+        "page_count": 1,
+        "extracted_chars": 14804,
+        "truncated": false,
+        "title": "Unesp - SP abre concurso para professor assistente em Assis",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": "2027-01-04",
+        "registration_end": "2027-02-03"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 475/2026",
+        "url": null,
+        "pci_link_id": "1709500",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-processo-seletivo-para-professor-substituto-de-fisica-em-sinop": {
+    "status": "BLOCKED",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "documents": [
+      {
+        "url": "https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-processo-seletivo-para-professor-substituto-de-fisica-em-sinop",
+        "type": "PCI_HTML",
+        "content_hash": "a891cb6b99cc8a507eedaeb6e8c2496031a9c44acebf2ca39c761612a025fd03",
+        "page_count": 1,
+        "extracted_chars": 6796,
+        "truncated": false,
+        "title": "UFMT - MT abre processo seletivo para professor substituto de Física em Sinop",
+        "evidence_status": "IRRELEVANT",
+        "tls_unverified": false,
+        "relevant": false,
+        "relevance_reason": "Notícia do PCI usada somente para localizar o edital.",
+        "opportunities_count": 0,
+        "registration_start": null,
+        "registration_end": "2027-02-04"
+      }
+    ],
+    "reader_version": 10,
+    "applicable": false,
+    "reason": "O PCI lista 1 edital(is), mas só libera os PDFs após verificação humana; fontes alternativas também foram tentadas.",
+    "errors": [],
+    "pci_protected_documents": [
+      {
+        "label": "EDITAL Nº 5",
+        "url": null,
+        "pci_link_id": "1709454",
+        "pci_news_code": null,
+        "access": "HUMAN_VERIFICATION_REQUIRED"
+      }
+    ]
+  },
+  "https://www.pciconcursos.com.br/noticias/usp-sao-carlos-sp-abre-concurso-publico-para-professor-doutor-na-area-de-quimica-ambiental": {
+    "status": "READ",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "reader_version": 10,
+    "documents": [
+      {
+        "url": "https://uspdigital.usp.br/gr/admissao",
+        "type": "PDF_PORTAL",
+        "content_hash": "dd567bc434e2242c7cd7232e03548ea3ef5c6ac802da82858ed5cbbd8ef8f15d",
+        "page_count": 12,
+        "extracted_chars": 32850,
+        "truncated": false,
+        "title": "",
+        "evidence_status": "MEDIUM",
+        "tls_unverified": false,
+        "relevant": true,
+        "relevance_reason": "Documento docente associado à área por: fisica, molecular, quimica.",
+        "form_reference": "026-2026 — Publicação do edital de concurso (16/12/2026)"
+      }
+    ],
+    "document_url": "https://uspdigital.usp.br/gr/admissao",
+    "document_type": "PDF_PORTAL",
+    "content_hash": "dd567bc434e2242c7cd7232e03548ea3ef5c6ac802da82858ed5cbbd8ef8f15d",
+    "confidence": "MEDIUM",
+    "applicable": true,
+    "requirements": {
+      "postgraduate_requirement_raw": "título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional",
+      "doctorate_requirement_raw": "título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional"
+    },
+    "evidence": [
+      {
+        "page": 2,
+        "text": "III – prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional; IV – prova de quitação com o serviço militar para candidatos do sexo masculino;",
+        "kinds": [
+          "doctorate",
+          "postgraduate"
+        ],
+        "context_terms": [],
+        "context_score": 0,
+        "requirement_cue": true
+      }
+    ],
+    "requirements_complete": true,
+    "reason": "Edital correspondente lido no portal oficial USP Digital.",
+    "errors": [],
+    "pci_protected_documents": []
+  },
+  "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-no-instituto-de-matematica-e-estatistica": {
+    "status": "READ",
+    "checked_at": "2026-12-16T17:19:35-03:00",
+    "reader_version": 10,
+    "documents": [
+      {
+        "url": "https://uspdigital.usp.br/gr/admissao",
+        "type": "PDF_PORTAL",
+        "content_hash": "33eb4c74c5d783913fd42c31368fa1164354f6d15b0d8aeaa8f638e9caca8e9b",
+        "page_count": 14,
+        "extracted_chars": 42322,
+        "truncated": false,
+        "title": "EDITAL DvAcad - 056/2026, DE 15 DE DEZEMBRO DE 2026",
+        "evidence_status": "MEDIUM",
+        "tls_unverified": false,
+        "relevant": true,
+        "relevance_reason": "Documento docente associado à área por: estatistica.",
+        "form_reference": "056-2026 — Publicação do edital de concurso (16/12/2026)"
+      }
+    ],
+    "document_url": "https://uspdigital.usp.br/gr/admissao",
+    "document_type": "PDF_PORTAL",
+    "content_hash": "33eb4c74c5d783913fd42c31368fa1164354f6d15b0d8aeaa8f638e9caca8e9b",
+    "confidence": "MEDIUM",
+    "applicable": true,
+    "requirements": {
+      "postgraduate_requirement_raw": "título de Livre-Docente outorgado pela USP ou por ela considerado equivalente"
+    },
+    "evidence": [
+      {
+        "page": 7,
+        "text": "II – prova de que é portador do título de Livre-Docente outorgado pela USP ou por ela considerado equivalente; III – prova de quitação com o serviço militar para candidatos do sexo masculino;",
+        "kinds": [
+          "postgraduate"
+        ],
+        "context_terms": [],
+        "context_score": 0,
+        "requirement_cue": true
+      }
+    ],
+    "requirements_complete": true,
+    "reason": "Edital correspondente lido no portal oficial USP Digital.",
+    "errors": [],
+    "pci_protected_documents": []
   }
 }
