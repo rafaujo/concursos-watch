@@ -2288,5 +2288,19 @@
     "official_read": 0,
     "official_reclassified": 0,
     "official_failures": 475
+  },
+  {
+    "run_at": "2026-12-21T17:17:19-03:00",
+    "discovered": 483,
+    "known": 457,
+    "new": 26,
+    "changed_listings": 33,
+    "processed": 224,
+    "failures": 0,
+    "relevant_new": 16,
+    "official_processed": 487,
+    "official_read": 0,
+    "official_reclassified": 0,
+    "official_failures": 487
   }
 ]
